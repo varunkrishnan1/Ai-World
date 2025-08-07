@@ -1,0 +1,7 @@
+{
+    "require": {
+        "orhanerday/open-ai": "^5.2",
+        "guzzlehttp/guzzle": "^7.9",
+        "hybridauth/hybridauth": "^3.10"
+    }
+}
